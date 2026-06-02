@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Pragati Shukla 👋
 
-<!--
-**shuklapragati/shuklapragati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech AIML Student at Kanpur Institute of Technology
 
-Here are some ideas to get you started:
+💻 Skills:
+- Python
+- C/C++
+- HTML, CSS, JavaScript
+- Flask
+- SQLite
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Projects:
+- VendorMitra
+- Queen's Salon Academy
+- Senseye
+- Portfolio Website
+
+🌱 Currently Learning:
+- Data Structures & Algorithms
+- Machine Learning
+- NumPy & Pandas
+
+📫 Reach me:
+Email: psshukla2029@gmail.com
+LinkedIn: https://linkedin.com/in/pragati-shukla-6a42a3323
